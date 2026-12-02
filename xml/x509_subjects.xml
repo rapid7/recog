@@ -1798,4 +1798,13 @@
     <param pos="1" name="host.name"/>
   </fingerprint>
 
+  <fingerprint pattern="^CN=DanfossSM800A(?:,.*)?$">
+    <description>Danfoss AK-SM 800A series system manager (StoreView Web, self-signed device certificate). The embedded controller presents this self-signed certificate; the vendor-hosted StoreView Web client and separate StoreView Web servers do not, so this distinguishes the controller from those.</description>
+    <example>CN=DanfossSM800A,O=Danfoss,OU=SM800A</example>
+    <param pos="0" name="service.vendor" value="Danfoss"/>
+    <param pos="0" name="service.product" value="AK-SM 800A"/>
+    <param pos="0" name="service.certainty" value="0.9"/>
+    <param pos="0" name="service.cpe23" value="cpe:/h:danfoss:ak-sm_800a:-"/>
+  </fingerprint>
+
 </fingerprints>
