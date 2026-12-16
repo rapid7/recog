@@ -954,10 +954,26 @@
     <param pos="1" name="service.version"/>
   </fingerprint>
 
+  <!-- OpenResty's release version embeds the bundled NGINX core version. -->
+  <fingerprint pattern="^openresty\/((\d+\.\d+\.\d+)\.\d+)$">
+    <description>OpenResty with bundled nginx version</description>
+    <example service.version="1.13.6.2" service.component.version="1.13.6" service.component.cpe23="cpe:/a:f5:nginx:1.13.6">openresty/1.13.6.2</example>
+    <example service.version="1.31.9.1" service.component.version="1.31.9" service.component.cpe23="cpe:/a:f5:nginx:1.31.9">openresty/1.31.9.1</example>
+    <param pos="0" name="service.vendor" value="OpenResty"/>
+    <param pos="0" name="service.product" value="OpenResty"/>
+    <param pos="1" name="service.version"/>
+    <param pos="0" name="service.cpe23" value="cpe:/a:openresty:openresty:{service.version}"/>
+    <param pos="0" name="service.component.vendor" value="nginx"/>
+    <param pos="0" name="service.component.family" value="nginx"/>
+    <param pos="0" name="service.component.product" value="nginx"/>
+    <param pos="2" name="service.component.version"/>
+    <param pos="0" name="service.component.cpe23" value="cpe:/a:f5:nginx:{service.component.version}"/>
+  </fingerprint>
+
   <fingerprint pattern="^openresty\/?([\d.]+)?$">
     <description>OpenResty OpenResty</description>
     <example>openresty</example>
-    <example service.version="1.13.6.2">openresty/1.13.6.2</example>
+    <example service.version="1.13.6">openresty/1.13.6</example>
     <param pos="0" name="service.vendor" value="OpenResty"/>
     <param pos="0" name="service.product" value="OpenResty"/>
     <param pos="1" name="service.version"/>
