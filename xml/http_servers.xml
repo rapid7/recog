@@ -1,5 +1,51 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <fingerprints matches="http_header.server" protocol="http" database_type="service" preference="0.90">
+  <fingerprint pattern="^pekko-http/(\d+(?:\.\d+){1,3})$">
+    <description>Apache Pekko HTTP server</description>
+    <example service.version="1.2.0">pekko-http/1.2.0</example>
+    <param pos="0" name="service.vendor" value="Apache"/>
+    <param pos="0" name="service.product" value="Pekko HTTP"/>
+    <param pos="1" name="service.version"/>
+  </fingerprint>
+
+  <fingerprint pattern="^Flywheel/(\d+(?:\.\d+){1,3})$">
+    <description>Flywheel hosting server</description>
+    <example service.version="5.1.0">Flywheel/5.1.0</example>
+    <param pos="0" name="service.vendor" value="Flywheel"/>
+    <param pos="0" name="service.product" value="Flywheel"/>
+    <param pos="1" name="service.version"/>
+  </fingerprint>
+
+  <fingerprint pattern="^imgproxy$">
+    <description>imgproxy image processing server</description>
+    <example>imgproxy</example>
+    <param pos="0" name="service.vendor" value="imgproxy"/>
+    <param pos="0" name="service.product" value="imgproxy"/>
+  </fingerprint>
+
+  <fingerprint pattern="^Squarespace$">
+    <description>Squarespace hosted website</description>
+    <example>Squarespace</example>
+    <param pos="0" name="service.vendor" value="Squarespace"/>
+    <param pos="0" name="service.product" value="Squarespace"/>
+  </fingerprint>
+
+  <fingerprint pattern="^Pepyaka(?:/(\d+(?:\.\d+){1,3}))?$">
+    <description>Wix Pepyaka web server</description>
+    <example>Pepyaka</example>
+    <example service.version="1.19.10">Pepyaka/1.19.10</example>
+    <param pos="0" name="service.vendor" value="Wix"/>
+    <param pos="0" name="service.product" value="Pepyaka"/>
+    <param pos="1" name="service.version"/>
+  </fingerprint>
+
+  <fingerprint pattern="^Google Frontend$">
+    <description>Google Frontend HTTP server</description>
+    <example>Google Frontend</example>
+    <param pos="0" name="service.vendor" value="Google"/>
+    <param pos="0" name="service.family" value="Google Web Server"/>
+    <param pos="0" name="service.product" value="Google Front End"/>
+  </fingerprint>
   <!-- HTTP Server headers are matched against these patterns to fingerprint HTTP servers. -->
 
   <fingerprint pattern="^Transmission$">
