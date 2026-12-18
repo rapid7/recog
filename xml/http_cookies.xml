@@ -5,6 +5,21 @@
   servers.
   -->
 
+  <fingerprint pattern="^_streamlit_xsrf=">
+    <description>Streamlit XSRF cookie</description>
+    <example>_streamlit_xsrf=opaque; Path=/; SameSite=Lax</example>
+    <param pos="0" name="service.vendor" value="Streamlit"/>
+    <param pos="0" name="service.product" value="Streamlit"/>
+  </fingerprint>
+
+  <fingerprint pattern="^GCP_IAP_XSRF_NONCE_[A-Za-z0-9_-]+=">
+    <description>Google Cloud Identity-Aware Proxy sign-in nonce</description>
+    <example>GCP_IAP_XSRF_NONCE_example-token=opaque; Path=/; Secure; HttpOnly</example>
+    <param pos="0" name="service.vendor" value="Google"/>
+    <param pos="0" name="service.family" value="Google Cloud"/>
+    <param pos="0" name="service.product" value="Identity-Aware Proxy"/>
+  </fingerprint>
+
   <fingerprint pattern="^__cfd?uid=">
     <description>CloudFlare web load balancer endpoint</description>
     <example>__cfuid=1337</example>
