@@ -5,6 +5,23 @@
   servers.
   -->
 
+  <fingerprint pattern="^(SVPNCOOKIE|SVPNNETWORKCOOKIE|SVPNTMPCOOKIE)=">
+    <description>Fortinet FortiGate SSL VPN cookie</description>
+    <example cookie="SVPNCOOKIE">SVPNCOOKIE=; path=/; expires=Sun, 11 Mar 1984 12:00:00 GMT; secure; httponly; SameSite=Strict</example>
+    <example cookie="SVPNNETWORKCOOKIE">SVPNNETWORKCOOKIE=; path=/remote/network; expires=Sun, 11 Mar 1984 12:00:00 GMT; secure; httponly; SameSite=Strict</example>
+    <example cookie="SVPNTMPCOOKIE">SVPNTMPCOOKIE=; path=/; secure; httponly</example>
+    <param pos="1" name="cookie"/>
+    <param pos="0" name="service.vendor" value="Fortinet"/>
+    <param pos="0" name="service.family" value="SSL-VPN"/>
+    <param pos="0" name="service.product" value="SSL-VPN"/>
+    <param pos="0" name="os.vendor" value="Fortinet"/>
+    <param pos="0" name="os.family" value="FortiOS"/>
+    <param pos="0" name="os.product" value="FortiOS"/>
+    <param pos="0" name="hw.vendor" value="Fortinet"/>
+    <param pos="0" name="hw.family" value="FortiGate"/>
+    <param pos="0" name="hw.device" value="Firewall"/>
+  </fingerprint>
+
   <fingerprint pattern="^__cfd?uid=">
     <description>CloudFlare web load balancer endpoint</description>
     <example>__cfuid=1337</example>
